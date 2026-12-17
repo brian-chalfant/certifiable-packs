@@ -35,6 +35,17 @@
     "questions/wiloak.json": "d3f5fb45d2cd3f04745d4be10f9b628246dd7d48fcbb0a7d4a0a037d02a54db0"
    }
   },
+  "comptia-agentops-plus-ag0-001": {
+   "format": 1,
+   "hash": "7f96081371b7ea90247aa64dec5a54d16a573ffc275b316802e91bc5fadef2bd",
+   "published": 202612171826,
+   "files": {
+    "pack.json": "9cf8730a9d15759e1bb371f2ca31ea772357b1b28dfb9fdc084dc7a4f8a174f6",
+    "questions/architect.json": "71cc30d0d3065c3cf086789571e8f34289759a85e3093960da0e6245da6bf35a",
+    "questions/hculap.json": "7d3a0fd007a6e1dcbf710bbcb630b7387156d880f6bb113b9c2d937604fb76cd",
+    "questions/original.json": "8c5dadc4be3718d4b36402f52cfd362a7765f96f105d8c86187a43de1b507276"
+   }
+  },
   "comptia-autoops-plus-at0-001": {
    "format": 1,
    "hash": "522d9e4d91ff9e4f720885914f432a24fb36104d6bf4ea2c075fbc15a07def78",
